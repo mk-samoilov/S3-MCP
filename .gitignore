@@ -1,11 +1,14 @@
-.venv
-venv
+.venv/
+venv/
 
 __pycache__
 
 .idea
 
-.claude
+.claude/
 CLAUDE.md
 
 .env
+
+*.log
+logs/
