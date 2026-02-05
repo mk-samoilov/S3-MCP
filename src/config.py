@@ -1,0 +1,1 @@
+"""Configuration on Pydantic settings."""
